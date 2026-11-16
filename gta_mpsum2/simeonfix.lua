@@ -52,6 +52,6 @@ CriminalEnterpriseSmeonFix = {
         CriminalEnterpriseSmeonFix.Ipl.Load()
         CriminalEnterpriseSmeonFix.Entities.Load()
 
-        RefreshInterior(CriminalEnterpriseSmeonFix.InteriorId)
+        RefreshInterior(CriminalEnterpriseSmeonFix.interiorId)
     end
 }

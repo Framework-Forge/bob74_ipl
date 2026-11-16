@@ -104,17 +104,17 @@ CreateThread(function()
     BikerDocumentForgery.LoadDefault() -- Document forgery: 1165, -3196.6, -39.01306
     BikerMethLab.LoadDefault() -- Meth lab: 1009.5, -3196.6, -38.99682
     BikerWeedFarm.LoadDefault() -- Weed farm: 1051.491, -3196.536, -39.14842
-    BikerClubhouse1.LoadDefault() -- 1107.04, -3157.399, -37.51859
-    BikerClubhouse2.LoadDefault() -- 998.4809, -3164.711, -38.90733
+    -- BikerClubhouse1.LoadDefault() -- Gerenciado pelo forge-garage
+    -- BikerClubhouse2.LoadDefault() -- Gerenciado pelo forge-garage
 
     -- ====================================================================
     -- =---------------------- [DLC: Import/Export] ----------------------=
     -- ====================================================================
-    ImportCEOGarage1.LoadDefault() -- Arcadius Business Centre
-    ImportCEOGarage2.LoadDefault() -- Maze Bank Building /!\ Do not load parts Garage1, Garage2 and Garage3 at the same time (overlaping issues)
-    ImportCEOGarage3.LoadDefault() -- Lom Bank /!\ Do not load parts Garage1, Garage2 and Garage3 at the same time (overlaping issues)
-    ImportCEOGarage4.LoadDefault() -- Maze Bank West /!\ Do not load parts Garage1, Garage2 and Garage3 at the same time (overlaping issues)
-    ImportVehicleWarehouse.LoadDefault() -- Vehicle warehouse: 994.5925, -3002.594, -39.64699
+    -- ImportCEOGarage1.LoadDefault() -- Gerenciado pelo forge-garage
+    -- ImportCEOGarage2.LoadDefault() -- Gerenciado pelo forge-garage
+    -- ImportCEOGarage3.LoadDefault() -- Gerenciado pelo forge-garage
+    -- ImportCEOGarage4.LoadDefault() -- Gerenciado pelo forge-garage
+    -- ImportVehicleWarehouse.LoadDefault() -- Gerenciado pelo forge-garage
 
     -- ====================================================================
     -- =------------------------ [DLC: Gunrunning] -----------------------=
@@ -125,7 +125,7 @@ CreateThread(function()
     -- ====================================================================
     -- =---------------------- [DLC: Smuggler's Run] ---------------------=
     -- ====================================================================
-    SmugglerHangar.LoadDefault() -- -1267.0 -3013.135 -49.5
+    -- SmugglerHangar.LoadDefault() -- Gerenciado pelo forge-garage
 
     -- ====================================================================
     -- =-------------------- [DLC: The Doomsday Heist] -------------------=
@@ -159,7 +159,7 @@ CreateThread(function()
     -- =------------------- [DLC: Los Santos Tuners] ---------------------=
     -- ====================================================================
     if GetGameBuildNumber() >= 2372 then
-        TunerGarage.LoadDefault() -- -1350.0, 160.0, -100.0
+        -- TunerGarage.LoadDefault() -- Gerenciado pelo forge-garage
         TunerMethLab.LoadDefault() -- 981.9999, -143.0, -50.0
         TunerMeetup.LoadDefault() -- -2000.0, 1113.211, -25.36243
     end
@@ -168,7 +168,7 @@ CreateThread(function()
     -- =------------------- [DLC: Los Santos The Contract] ---------------------=
     -- ====================================================================
     if GetGameBuildNumber() >= 2545 then
-        MpSecurityGarage.LoadDefault() -- -1071.4387, -77.033875, -93.525505
+        -- MpSecurityGarage.LoadDefault() -- Gerenciado pelo forge-garage
         MpSecurityMusicRoofTop.LoadDefault() -- -592.6896, 273.1052, 116.302444
         MpSecurityStudio.LoadDefault() -- -1000.7252, -70.559875, -98.10669
         MpSecurityBillboards.LoadDefault() -- -592.6896, 273.1052, 116.302444
@@ -183,7 +183,7 @@ CreateThread(function()
     -- ====================================================================
     if GetGameBuildNumber() >= 2699 then
         CriminalEnterpriseSmeonFix.LoadDefault() -- -50.2248, -1098.8325, 26.049742
-        CriminalEnterpriseVehicleWarehouse.LoadDefault() -- 800.13696, -3001.4297, -65.14074
+        -- CriminalEnterpriseVehicleWarehouse.LoadDefault() -- Gerenciado pelo forge-garage
         CriminalEnterpriseWarehouse.LoadDefault() -- 849.1047, -3000.209, -45.974354
     end
 
@@ -191,8 +191,8 @@ CreateThread(function()
     -- =------------------- [DLC: Los Santos Drug Wars] ------------------=
     -- ====================================================================
     if GetGameBuildNumber() >= 2802 then
-        DrugWarsFreakshop.LoadDefault() -- 570.9713, -420.0727, -70.000
-        DrugWarsGarage.LoadDefault() -- 519.2477, -2618.788, -50.000
+        -- DrugWarsFreakshop.LoadDefault() -- Gerenciado pelo forge-garage
+        -- DrugWarsGarage.LoadDefault() -- Gerenciado pelo forge-garage
         DrugWarsLab.LoadDefault() -- 483.4252, -2625.071, -50.000
     end
 
@@ -210,9 +210,9 @@ CreateThread(function()
     -- ====================================================================
     if GetGameBuildNumber() >= 3095 then
         ChopShopCargoShip.LoadDefault() -- -344.4349, -4062.832, 17.000
-        ChopShopCartelGarage.LoadDefault() -- 1220.133, -2277.844, -50.000
+        -- ChopShopCartelGarage.LoadDefault() -- Gerenciado pelo forge-garage
         ChopShopLifeguard.LoadDefault() -- -1488.153, -1021.166, 5.000
-        ChopShopSalvage.LoadDefault() -- 1077.276, -2274.876, -50.000
+        -- ChopShopSalvage.LoadDefault() -- Gerenciado pelo forge-garage
     end
 
     -- ====================================================================
@@ -236,7 +236,7 @@ CreateThread(function()
     -- ====================================================================
     -- =----------------------- [DLC: Money Fronts] ----------------------=
     -- ====================================================================
-    if IsDlcPresent(`mp2025_01`) then
+    if GetGameBuildNumber() >= 3570 then
         MoneyCarwash.LoadDefault() -- 26.074, -1398.979, -75.0
         MoneyOffice.LoadDefault() -- -1160.493, -1538.932, -50.0
     end
@@ -244,23 +244,12 @@ CreateThread(function()
     -- ====================================================================
     -- =---------------- [DLC: A Safehouse in the Hills] -----------------=
     -- ====================================================================
-    if IsDlcPresent(`mp2025_02`) then
+    if GetGameBuildNumber() >= 3717 then
         Mansion1.LoadDefault() -- 543.852, 712.754, 201.0
         Mansion2.LoadDefault() -- -1630.434, 470.852, 128.0
         Mansion3.LoadDefault() -- -2601.712, 1874.826, 166.0
         MansionBasement1.LoadDefault()
         MansionBasement2.LoadDefault()
         MansionBasement3.LoadDefault()
-    end
-
-    -- ====================================================================
-    -- =----------------- [DLC: The Kortz Center Heist] ------------------=
-    -- ====================================================================
-    if IsDlcPresent(`mp2026_01`) then
-        KortzMuseum.LoadDefault() -- -2242.157, 270.780, 173.5
-        KortzExhibition.LoadDefault() -- 2603.167, 5903.761, -50.0
-        KortzBasement.LoadDefault() -- 2631.411, 5893.864, -62.0
-        KortzLoadingBay.LoadDefault() -- 2693.671, 5877.493, -62.0
-        KortzWorkshop.LoadDefault() -- 2583.915, 5961.410, -50.0
     end
 end)

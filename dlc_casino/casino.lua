@@ -64,7 +64,7 @@ DiamondCasino = {
     LoadDefault = function()
         DiamondCasino.Ipl.Building.Load()
         DiamondCasino.Ipl.Main.Load()
-        DiamondCasino.Ipl.Carpark.Load()
-        DiamondCasino.Ipl.Garage.Load()
+        -- DiamondCasino.Ipl.Carpark.Load() -- Gerenciado pelo forge-garage
+        -- DiamondCasino.Ipl.Garage.Load() -- Gerenciado pelo forge-garage
     end
 }
