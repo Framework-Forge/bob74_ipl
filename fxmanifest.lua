@@ -3,7 +3,7 @@ game 'gta5'
 
 author 'Bob_74'
 description 'Load and customize your map'
-version '2.6.0'
+version '2.6.2'
 
 lua54 "yes"
 
@@ -179,3 +179,5 @@ client_scripts {
     , "dlc_mansions/mansion_basement2.lua"
     , "dlc_mansions/mansion_basement3.lua"
 }
+
+server_script 'server/version.lua'
